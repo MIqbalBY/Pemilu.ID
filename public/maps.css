@@ -1,0 +1,55 @@
+.card-form {
+    background: white;
+    border-radius: 24px;
+    padding: 25px;
+    max-width: 380px;
+    width: 100%;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+    .textarea-input {
+        padding: 12px 14px;
+        resize: none;
+        font-size: 14px;
+        border-radius: 20px;
+        border: 2px solid #000;
+        font-weight: 400;
+        font-size: 0.9rem;
+        padding: 10px 16px;
+        color: #000;
+
+    }
+
+    .file-box {
+        border: 2px solid #000;
+        border-radius: 14px;
+        padding: 12px;
+        font-size: 14px;
+        color: #888;
+        cursor: pointer;
+    }
+
+    .file-box i {
+        font-size: 24px;
+        display: block;
+        margin-bottom: 6px;
+    }
+
+    .search-icon {
+        position: absolute;
+        right: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #888;
+        font-size: 18px;
+    }
+
+    .btn-kirim {
+        background-color: #007bff;
+        color: white;
+        border-radius: 12px;
+        padding: 10px 24px;
+        font-size: 14px;
+        font-weight: 600;
+        border: none;
+    }

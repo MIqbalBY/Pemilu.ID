@@ -1,0 +1,94 @@
+/* 
+  File : profile.css
+  Description : Styling untuk halaman profil pengguna Pemilu.ID
+  Created by : Kayla Putri Maharani | NRP 5026231158
+  Date : 9/11/2025
+*/
+
+    body {
+      background-color: #0046AD;
+      background-image: url("{{ asset('img/texture.png') }}");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      font-family: 'Outfit', sans-serif;
+      color: #000;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* ===== Layer Putih Melengkung dari Tengah ===== */
+    .profile-section {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 70px 24px 50px;
+      min-height: 68vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 5;
+    }
+
+    /* ===== Profil di Area Biru ===== */
+    .profile-header {
+      text-align: center;
+      padding-top: 60px;
+      padding-bottom: 60px;
+      background: #fff;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+
+    }
+
+    .profile-pic {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background-color: #fff;
+      border: 3px solid #5a5e64;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 10px auto;
+    }
+
+    .profile-pic i {
+      font-size: 2.8rem;
+      color: #3c3f42;
+    }
+
+    /* ===== Info Card ===== */
+    .info-card {
+      width: 100%;
+      background: #fff;
+      border-radius: 50px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+      padding: 10px 20px;
+      font-weight: 500;
+    }
+
+    /* ===== Buttons ===== */
+    .btn-yellow {
+      background-color: #F9C80E;
+      color: #000;
+      font-weight: 600;
+      border: none;
+      border-radius: 50px;
+      width: 100%;
+      padding: 10px 0;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn-red {
+      background-color: #D83131;
+      color: #fff;
+      font-weight: 600;
+      border: none;
+      border-radius: 50px;
+      width: 100%;
+      padding: 10px 0;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    }
